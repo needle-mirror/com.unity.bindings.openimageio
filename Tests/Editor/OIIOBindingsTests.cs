@@ -118,7 +118,7 @@ namespace UnityEngine.Bindings.OpenImageIO.Tests
         [Test]
         [TestCase("exr", 0, "f2ff785a344874d429edb7be0065d286", Description = "EXR File Output")]
         [TestCase("png", 0, "11249b7f3bcc3594084e04d5f69f5163", Description = "PNG File Output")]
-        [TestCase("jpg", 70, "bca35194ecf29384eb80cf4666af720e", Description = "JPG File Output")]
+        [TestCase("jpg", 70, "bca35194ecf29384eb80cf4666af720e", Description = "JPG File Output", ExcludePlatform = "Linux", Reason = "Editor crashes when writing JPG files on Linux, https://jira.unity3d.com/browse/REC-1669")]
         public void OIIOBindings_WriteFilesAsExpected(string extension, int jpgCompression, string referenceImageGUID)
         {
             unsafe

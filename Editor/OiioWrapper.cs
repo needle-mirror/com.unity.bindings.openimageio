@@ -24,7 +24,7 @@ namespace UnityEditor.Bindings.OpenImageIO
         /// <param name="filePath">Path of the file to write.</param>
         /// <param name="nImages">Number of sub-images in this file.</param>
         /// <param name="headers">Pointer to ImageHeaders for the file to write.</param>
-        /// <returns></returns>
+        /// <returns>An integer representing the return code</returns>
         [DllImport(LibraryPath)]
         public static extern unsafe int WriteImage(FixedString4096Bytes filePath,
             uint nImages,
